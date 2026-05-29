@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-<title>EVA</title>
+<title>EVA CLOUD</title>
 
 <style>
 
@@ -24,6 +25,12 @@ button{
 padding:10px;
 background:lime;
 border:none;
+margin-top:10px;
+}
+
+#result{
+margin-top:20px;
+font-size:20px;
 }
 
 </style>
@@ -34,6 +41,8 @@ border:none;
 <h1>EVA CLOUD</h1>
 
 <input id="cmd" placeholder="Type command">
+
+<br><br>
 
 <button onclick="run()">ENTER</button>
 
@@ -48,17 +57,22 @@ document.getElementById("cmd").value;
 
 if(cmd=="eva"){
 document.getElementById("result").innerHTML =
-"Connected To EVA";
+"Connected To EVA CLOUD";
 }
 
 else if(cmd=="eva image"){
 document.getElementById("result").innerHTML =
-"Showing Images";
+"Showing EVA Images";
 }
 
 else if(cmd=="eva video"){
 document.getElementById("result").innerHTML =
-"Showing Videos";
+"Showing EVA Videos";
+}
+
+else{
+document.getElementById("result").innerHTML =
+"Unknown Command";
 }
 
 }
